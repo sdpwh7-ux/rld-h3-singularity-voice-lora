@@ -31,7 +31,7 @@ Use [ComfyUI v0.50.0](https://github.com/Comfy-Org/ComfyUI/tree/v0.50.0) with [C
 | Same | `vae` | `minimax_h3_video_vae_int8_convrot.safetensors` |
 | Same | `vae` | `minimax_h3_audio_vae_fp32.safetensors` |
 | [PI-4](https://huggingface.co/Lakonik/pi-H3) | `loras` | `pi_h3_1_5_4step_dwd_adapter_int8_convrot.safetensors` |
-| RLD Research model release | `loras` | `rld-h3-singularity-voice-lora-r64-s200.safetensors` |
+| [RLD Research on Hugging Face](https://huggingface.co/RLDResearch/rld-h3-singularity-voice-lora) · [Download LoRA](https://huggingface.co/RLDResearch/rld-h3-singularity-voice-lora/resolve/main/rld-h3-singularity-voice-lora-r64-s200.safetensors) | `loras` | `rld-h3-singularity-voice-lora-r64-s200.safetensors` |
 
 Check the voice file against [the release manifest](HF_RELEASE_MANIFEST.json). SHA-256 must equal `ce85ffb5c16acfb3ba39a1b70ac5256d020e2a784365914edba8a39ebea2b9aa`.
 

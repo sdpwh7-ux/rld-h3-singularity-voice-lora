@@ -9,5 +9,7 @@
   "architecture": "MiniMax-H3",
   "base": "DataifyResearch/Minimax-h3_Singularity_V3",
   "adapter": "Lakonik/pi-H3",
-  "license": "MiniMax-H3 Community License"
+  "license": "MiniMax-H3 Community License",
+  "huggingface_url": "https://huggingface.co/RLDResearch/rld-h3-singularity-voice-lora",
+  "download_url": "https://huggingface.co/RLDResearch/rld-h3-singularity-voice-lora/resolve/main/rld-h3-singularity-voice-lora-r64-s200.safetensors"
 }

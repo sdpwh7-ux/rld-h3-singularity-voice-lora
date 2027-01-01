@@ -1,0 +1,8 @@
+/hf_staging/
+/hf_weights/
+*.safetensors
+*.py[cod]
+__pycache__/
+.venv/
+.DS_Store
+.pytest_cache/

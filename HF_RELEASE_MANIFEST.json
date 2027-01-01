@@ -1,0 +1,13 @@
+{
+  "filename": "rld-h3-singularity-voice-lora-r64-s200.safetensors",
+  "bytes": 322082472,
+  "sha256": "ce85ffb5c16acfb3ba39a1b70ac5256d020e2a784365914edba8a39ebea2b9aa",
+  "precision": "BF16",
+  "rank": 64,
+  "alpha": 64,
+  "step": 200,
+  "architecture": "MiniMax-H3",
+  "base": "DataifyResearch/Minimax-h3_Singularity_V3",
+  "adapter": "Lakonik/pi-H3",
+  "license": "MiniMax-H3 Community License"
+}

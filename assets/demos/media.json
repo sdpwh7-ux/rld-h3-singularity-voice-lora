@@ -1,0 +1,34 @@
+{
+  "cafe-female.png": {
+    "bytes": 1489693,
+    "sha256": "cfb141b405c0e7a3d9091e3356c79f19adb282e84e193c19996e7c8f6e354499"
+  },
+  "cafe-male.png": {
+    "bytes": 1396113,
+    "sha256": "9b38199bff01e17f7b94b35301ad18ace77bd792b830e7732878522d77cbbf78"
+  },
+  "dual-base.mp4": {
+    "bytes": 1627836,
+    "sha256": "26c11bcb443c5cf50faa6c09686caad54cdb6cefe5a77ce68b4ab287a5dadd5b"
+  },
+  "dual-lora.mp4": {
+    "bytes": 1670595,
+    "sha256": "d89380500d3b2bc8bc45886e1ab3d7db926768f7ee46b67965628452ebf22be0"
+  },
+  "single-f-base.mp4": {
+    "bytes": 1360426,
+    "sha256": "20d8b80c1919c6e88e500c7644c42a89a05783c582cfc643466c8b0aef98f83d"
+  },
+  "single-f-lora.mp4": {
+    "bytes": 1347919,
+    "sha256": "d67540edf7abdb65302f73f21489ac845e32858cdd1bade9692a02676c0c3a42"
+  },
+  "single-m-base.mp4": {
+    "bytes": 1107350,
+    "sha256": "8df6f9a67f902c9d7bca23166765026ae65599607ac0152e51bdcf9bda1e69d3"
+  },
+  "single-m-lora.mp4": {
+    "bytes": 1089395,
+    "sha256": "c22aa6a0d873e098914153da0758d5a7e631360cf75b4616063e66513cc2c204"
+  }
+}
